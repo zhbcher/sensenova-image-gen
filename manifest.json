@@ -1,0 +1,8 @@
+{
+  "name": "sensenova-image-gen",
+  "version": "2.0.0",
+  "category": "Image Generation",
+  "description": "商汤 U1 Fast 文生图技能。双模式运行：本地生图（Mode A）或纯 prompt 顾问（Mode C）。含 10 大类结构化 prompt 模板，覆盖海报、信息图、UI 样机、插画场景、头像、学术图、技术图等场景。",
+  "homepage": "https://github.com/zhbcher/openclaw-skills/tree/main/skills/sensenova-image-gen",
+  "compat": ["openclaw"]
+}
